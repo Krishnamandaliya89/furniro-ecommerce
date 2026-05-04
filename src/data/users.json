@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1777886536781",
+    "name": "kush",
+    "email": "kush@gmail.com",
+    "password": "Kush_89"
+  },
+  {
+    "id": "1777889418185",
+    "name": "alexa",
+    "email": "alex@gmail.com",
+    "password": "alex1234"
+  },
+  {
+    "id": "1777890044936",
+    "name": "xyz",
+    "email": "xyz@gmail.com",
+    "password": "123456"
+  },
+  {
+    "id": "owner-001",
+    "name": "Krishna (Owner)",
+    "email": "admin@furniro.com",
+    "password": "admin"
+  }
+]

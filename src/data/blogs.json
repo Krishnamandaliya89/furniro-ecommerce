@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1777891391875",
+    "date": "04 May 2026",
+    "title": "timber",
+    "excerpt": "long lasting and hard and luxury meets to the door steps",
+    "content": "ambkefmg evkferfd nk ejvfjkevj",
+    "image": "/B1.jpg",
+    "author": "Admin",
+    "category": "Wood"
+  },
+  {
+    "id": "1",
+    "title": "Going all-in with millennial design",
+    "excerpt": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "content": "Full content goes here...",
+    "image": "/B1.jpg",
+    "author": "Admin",
+    "date": "14 Oct 2022",
+    "category": "Design"
+  },
+  {
+    "id": "2",
+    "title": "Exploring new ways of decorating",
+    "excerpt": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "content": "Full content goes here...",
+    "image": "/B2.jpg",
+    "author": "Admin",
+    "date": "14 Oct 2022",
+    "category": "Handmade"
+  }
+]

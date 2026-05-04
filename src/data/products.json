@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "name": "Syltherine",
+    "description": "Stylish cafe chair",
+    "price": "2.500.000",
+    "originalPrice": "3.500.000",
+    "image": "/p1.png",
+    "tag": "-30%",
+    "category": "Chairs",
+    "stock": 10000
+  },
+  {
+    "id": "2",
+    "name": "Leviosa",
+    "description": "Comfortable Sofa",
+    "price": "2.500.000",
+    "image": "/p2.png",
+    "category": "Sofas",
+    "stock": 10000
+  },
+  {
+    "id": "3",
+    "name": "Lolito",
+    "description": "Luxury Big sofa",
+    "price": "7.000.000",
+    "originalPrice": "14.000.000",
+    "image": "/p3.jpg",
+    "tag": "-50%",
+    "category": "Sofas",
+    "stock": 10000
+  },
+  {
+    "id": "4",
+    "name": "Respira",
+    "description": "Cool Lamp Table",
+    "price": "500.000",
+    "image": "/p4.png",
+    "tag": "New",
+    "category": "Tables",
+    "stock": 10000
+  },
+  {
+    "id": "5",
+    "name": "Grifo",
+    "description": "Soft Sofa",
+    "price": "1.500.000",
+    "image": "/p5.png",
+    "category": "Sofas",
+    "stock": 10000
+  },
+  {
+    "id": "6",
+    "name": "Muggo",
+    "description": "Comfort Sofa",
+    "price": "150.000",
+    "image": "/p6.jpg",
+    "tag": "New",
+    "category": "Sofas",
+    "stock": 10000
+  },
+  {
+    "id": "7",
+    "name": "Pingky",
+    "description": "Cube Bed Set",
+    "price": "7.000.000",
+    "originalPrice": "14.000.000",
+    "image": "/p7.jpg",
+    "tag": "-50%",
+    "category": "Beds",
+    "stock": 10000
+  },
+  {
+    "id": "8",
+    "name": "Potty",
+    "description": "Minimalist Chairs",
+    "price": "500.000",
+    "image": "/p8.jpg",
+    "tag": "New",
+    "category": "Chairs",
+    "stock": 1000
+  },
+  {
+    "id": "1777891920316",
+    "name": "Timber",
+    "description": "timber lamp stands of luxury meets the bedroom.",
+    "price": "5000",
+    "category": "Lamps",
+    "image": "/p1.png",
+    "stock": 1000
+  }
+]
